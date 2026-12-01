@@ -178,6 +178,7 @@ Crawl sites, find technical defects, and monitor indexability at scale.
 | [Seobility](https://www.seobility.net/en/) | SEO software with crawling, rank tracking, backlinks, and reporting. | [See website](https://www.seobility.net/en/) | varies | Check website |
 | [Seodity](https://seodity.com/) | Complete SEO toolkit for growing organic visibility. | [See website](https://seodity.com/) | varies | Check website |
 | [SEOnaut](https://seonaut.org) | Open-source technical SEO auditing tool. | [See website](https://seonaut.org) | varies | Check website |
+| [SERPilot](https://serpilot.com/en) | Technical and on-page SEO audits, website performance testing, and image analysis. | [Free](https://serpilot.com/en) | free | Free tools |
 | [Server-side Rendering Checker](https://www.crawlably.com/ssr-checker/) | Compare server-rendered and browser-rendered page output. | [See website](https://www.crawlably.com/ssr-checker/) | varies | Check website |
 | [SiteAnalyzer](https://site-analyzer.pro/) | Scan websites and inspect detailed page-level SEO data. | [See website](https://site-analyzer.pro/) | varies | Check website |
 | [Sitebulb](https://sitebulb.com/) | Desktop and cloud auditing with prioritised recommendations. | [£95/year](https://sitebulb.com/pricing/) | annual licence | 14-day free trial |
