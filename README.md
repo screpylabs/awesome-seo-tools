@@ -551,6 +551,7 @@ Validate sitemaps, structured data, redirects, metadata, and technical SEO signa
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
 | [Ahrefs SEO Toolbar](https://chrome.google.com/webstore/detail/ahrefs-seo-toolbar-on-pag/hgmoccdbjhknikckedaaebbpdeebhiei) | Extension for on-page reports, links, redirects, and country SERPs. | [See website](https://chrome.google.com/webstore/detail/ahrefs-seo-toolbar-on-pag/hgmoccdbjhknikckedaaebbpdeebhiei) | varies | Check website |
+| [AnswerSignal](https://answersignal.io/) | Checks seven homepage signals for answer engines and shows the evidence behind each finding. | [$0 during pilot](https://answersignal.io/#pilot) | No card required during pilot | Free pilot |
 | [Broken Link Checker](https://www.brokenlinkcheck.com/) | Find and report broken links on a website. | [See website](https://www.brokenlinkcheck.com/) | varies | Check website |
 | [Checkbot](https://www.checkbot.io/) | Browser crawler for common SEO, speed, and security checks. | [See website](https://www.checkbot.io/) | varies | Check website |
 | [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) | Generate FAQ structured-data markup. | [See website](https://foxmaya.com/tools/faq-schema-generator) | varies | Check website |
