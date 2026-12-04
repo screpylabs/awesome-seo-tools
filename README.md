@@ -516,6 +516,7 @@ Track availability, outages, page changes, and critical website health signals.
 | [Hexometer](https://hexometer.com/) | Website monitoring for technical, performance, and SEO issues. | [$9/mo](https://hexometer.com/pricing) | monthly | Free plan |
 | [Loader.io](https://loader.io/) | Cloud-based load testing for site performance. | [See website](https://loader.io/) | varies | Check website |
 | [Pingdom](https://tools.pingdom.com/) | Test page load time and performance. | [See website](https://tools.pingdom.com/) | varies | Check website |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted uptime monitoring, TLS and domain expiry checks, and status pages. | [Free](https://github.com/NikKurkov/sitewatcher) | open-source | Free to self-host |
 | [Screpy](https://screpy.com/) | Website audit, rank tracking, monitoring, and SEO reporting. | [$16/mo](https://screpy.com/pricing/) | annual billing | Free trial |
 
 ## SEO browser extensions
