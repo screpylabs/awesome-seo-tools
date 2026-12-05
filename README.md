@@ -281,6 +281,7 @@ Analyse backlink profiles, discover prospects, and manage link campaigns.
 | [BuzzStream](https://www.buzzstream.com/) | Link prospecting, outreach, and digital PR relationship management. | [See website](https://www.buzzstream.com/pricing) | varies | See pricing page |
 | [cognitiveSEO](https://cognitiveseo.com/) | Backlink analysis, unnatural link detection, and tracking. | [See website](https://cognitiveseo.com/pricing/) | varies | See pricing page |
 | [HARO Connectively](https://www.connectively.us/) | Source-journalist matching for earned media opportunities. | [Free](https://www.connectively.us/pricing) | free plan | Free plan |
+| [Karma.Domains](https://karma.domains/) | Expired and auction domain search with backlink, traffic, and Wayback history filters. | [See website](https://karma.domains/) | varies | Free trial |
 | [Linkody](https://www.linkody.com/) | Backlink tracking, competitor monitoring, and reporting. | [See website](https://www.linkody.com/pricing) | varies | See pricing page |
 | [LinkResearchTools](https://www.linkresearchtools.com/) | Enterprise backlink analysis and link-risk workflows. | [See website](https://www.linkresearchtools.com/pricing/) | varies | See pricing page |
 | [Majestic](https://majestic.com/) | Backlink index, link metrics, and competitor research. | [See website](https://majestic.com/plans) | varies | See pricing page |
