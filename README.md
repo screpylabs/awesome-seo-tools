@@ -341,6 +341,7 @@ Create, validate, manage, and monitor rich-result markup.
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
 | [All in One SEO](https://aioseo.com/) | WordPress SEO suite with schema, sitemaps, and audits. | [See website](https://aioseo.com/pricing/) | varies | See pricing page |
+| [Digital Scholar Schema Markup Generator](https://digitalscholar.in/schema-generator-tools/) | Generate JSON-LD from templates for articles, local businesses, products and events. | Free | free tool | Free tool |
 | [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) | Generate FAQ structured-data markup. | [See website](https://foxmaya.com/tools/faq-schema-generator) | varies | Check website |
 | [Google Rich Results Test](https://search.google.com/test/rich-results) | Test pages and code for Google rich-result eligibility. | [Free](https://search.google.com/test/rich-results) | free tool | Free tool |
 | [Hall Analysis Schema Markup Validator](https://www.hallanalysis.com/) | Generate and inspect JSON-LD markup. | [Free](https://www.hallanalysis.com/json-ld-generator/) | free tool | Free tool |
