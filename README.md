@@ -10,7 +10,7 @@
 02. [Keyword research and clustering](#keyword-research-and-clustering) (30)
 03. [Rank tracking and SERP intelligence](#rank-tracking-and-serp-intelligence) (31)
 04. [Technical SEO crawlers and audits](#technical-seo-crawlers-and-audits) (38)
-05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (42)
+05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (43)
 06. [AI SEO and content creation](#ai-seo-and-content-creation) (23)
 07. [Backlink research and link building](#backlink-research-and-link-building) (20)
 08. [Digital PR and outreach](#digital-pr-and-outreach) (14)
@@ -26,12 +26,12 @@
 18. [Free search-engine tools](#free-search-engine-tools) (10)
 19. [Uptime and website monitoring](#uptime-and-website-monitoring) (6)
 20. [SEO browser extensions](#seo-browser-extensions) (19)
-21. [SEO validators and checkers](#seo-validators-and-checkers) (22)
-22. [Social media and Open Graph](#social-media-and-open-graph) (5)
+21. [SEO validators and checkers](#seo-validators-and-checkers) (23)
+22. [Social media and Open Graph](#social-media-and-open-graph) (6)
 
 ## About
 
-- **262 unique tools** across **22 SEO workflows**.
+- **263 unique tools** across **22 SEO workflows**.
 - Direct vendor links only; no affiliate links or sponsored ordering.
 - Listings are alphabetical within each category.
 - Pricing last reviewed: **21 July 2026**. Prices can change; always confirm on the vendor website before buying.
@@ -234,6 +234,7 @@ Improve pages, briefs, entities, topical coverage, and content quality.
 | [Spexia](https://getspexia.com/) | Content creation and optimisation toolkit for informational and e-commerce sites. | [See website](https://getspexia.com/) | varies | Check website |
 | [Surfer](https://surferseo.com/) | Content editor and optimisation workflows based on SERPs. | [$99/mo](https://surferseo.com/pricing/) | monthly | 7-day money-back guarantee |
 | [TailorTask](https://www.tailortask.ai/solutions/for-seo) | AI agents for internal linking, outreach, and blog creation. | [See website](https://www.tailortask.ai/solutions/for-seo) | varies | Check website |
+| [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) | Check one public page’s title, description, canonical, robots and H1 metadata. | [Free](https://technovier.com/tools/seo-meta-tag-checker) | free tool | Free tool; no account required |
 | [TextOptimizer](https://chrome.google.com/webstore/detail/textoptimizer/fdbbkmpdjmpnebmdgbhcodhlafiicnkd) | Extract relevant terms and intent cues from search results. | [See website](https://chrome.google.com/webstore/detail/textoptimizer/fdbbkmpdjmpnebmdgbhcodhlafiicnkd) | varies | Check website |
 | [TuxSEO](https://tuxseo.com/) | Automated SEO blog creation for businesses. | [See website](https://tuxseo.com/) | varies | Check website |
 
@@ -570,6 +571,7 @@ Validate sitemaps, structured data, redirects, metadata, and technical SEO signa
 | [Server-side Rendering Checker](https://www.crawlably.com/ssr-checker/) | Compare server-rendered and browser-rendered page output. | [See website](https://www.crawlably.com/ssr-checker/) | varies | Check website |
 | [Sitemap Health Checker](https://mydentify.com/tools/sitemap-health-checker) | Check sitemap XML structure, duplicate URLs, lastmod dates, and a bounded sample of sitemap indexes. | [Free](https://mydentify.com/tools/sitemap-health-checker) | free tool | Free tool |
 | [Siteliner](https://www.siteliner.com/) | Find duplicate content, broken links, and quality issues. | [See website](https://www.siteliner.com/) | varies | Check website |
+| [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) | Inspect metadata presence, canonical, robots and social fields on one public HTML page. | [Free](https://technovier.com/tools/seo-meta-tag-checker) | free tool | Free tool; no account required |
 | [Wizardstool](https://wizardstool.com/) | Check sites for broken links. | [See website](https://wizardstool.com/) | varies | Check website |
 | [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) | Validate XML sitemaps for errors. | [See website](https://www.xml-sitemaps.com/validate-xml-sitemap.html) | varies | Check website |
 
@@ -584,6 +586,7 @@ Preview, validate, and improve social metadata that supports content distributio
 | [ogimg.xyz](https://ogimg.xyz/) | Generate branded Open Graph images programmatically. | [See website](https://ogimg.xyz/) | varies | Check website |
 | [Open Graph Debugger](https://developers.facebook.com/tools/debug/) | Debug Open Graph metadata before sharing. | [See website](https://developers.facebook.com/tools/debug/) | varies | Check website |
 | [ShotOG](https://github.com/nicepkg/shotog) | Open-source edge-native Open Graph image generation API. | [See website](https://github.com/nicepkg/shotog) | varies | Check website |
+| [Technovier SEO Meta Tag Checker](https://technovier.com/tools/seo-meta-tag-checker) | Inspect a public page’s Open Graph and Twitter Card metadata fields. | [Free](https://technovier.com/tools/seo-meta-tag-checker) | free tool | Free tool; no account required |
 
 ## Contribute
 
