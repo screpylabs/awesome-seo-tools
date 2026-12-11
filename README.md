@@ -579,6 +579,7 @@ Preview, validate, and improve social metadata that supports content distributio
 
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
+| [500Toolbox Open Graph Generator](https://www.500toolbox.com/tools/web/open-graph-generator) | Generate Open Graph tags with a live social preview card. | [$0/mo](https://www.500toolbox.com/tools/web/open-graph-generator) | Free | Yes |
 | [BuzzSumo](https://buzzsumo.com/) | Content research, link analysis, and social media intelligence. | [See website](https://buzzsumo.com/) | varies | Check website |
 | [ContentStudio](https://app.contentstudio.io) | Discover niche content and publish it across social channels. | [See website](https://app.contentstudio.io) | varies | Check website |
 | [ogimg.xyz](https://ogimg.xyz/) | Generate branded Open Graph images programmatically. | [See website](https://ogimg.xyz/) | varies | Check website |
