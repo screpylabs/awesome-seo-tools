@@ -8,10 +8,10 @@
 
 01. [All-in-one SEO platforms](#all-in-one-seo-platforms) (24)
 02. [Keyword research and clustering](#keyword-research-and-clustering) (30)
-03. [Rank tracking and SERP intelligence](#rank-tracking-and-serp-intelligence) (31)
+03. [Rank tracking and SERP intelligence](#rank-tracking-and-serp-intelligence) (32)
 04. [Technical SEO crawlers and audits](#technical-seo-crawlers-and-audits) (38)
 05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (42)
-06. [AI SEO and content creation](#ai-seo-and-content-creation) (23)
+06. [AI SEO and content creation](#ai-seo-and-content-creation) (24)
 07. [Backlink research and link building](#backlink-research-and-link-building) (20)
 08. [Digital PR and outreach](#digital-pr-and-outreach) (14)
 09. [Local SEO and map visibility](#local-seo-and-map-visibility) (11)
@@ -31,7 +31,7 @@
 
 ## About
 
-- **262 unique tools** across **22 SEO workflows**.
+- **263 unique tools** across **22 SEO workflows**.
 - Direct vendor links only; no affiliate links or sponsored ordering.
 - Listings are alphabetical within each category.
 - Pricing last reviewed: **21 July 2026**. Prices can change; always confirm on the vendor website before buying.
@@ -120,6 +120,7 @@ Track organic positions, local results, SERP features, and competitors.
 | [MozBar](https://moz.com/products/pro/seo-toolbar) | Browser toolbar for instant page and SERP metrics. | [See website](https://moz.com/products/pro/seo-toolbar) | varies | Check website |
 | [MST SERP Counter](https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn) | Show position numbers directly in Google search results. | [See website](https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn) | varies | Check website |
 | [Nightwatch](https://www.nightwatch.io/) | Rank tracking with local visibility and reporting. | [See website](https://www.nightwatch.io/pricing) | varies | See pricing page |
+| [Nolyn LLM Visibility Checker](https://www.nolyn.ai/tools/ai-visibility-checker) | Checks brand mentions and cited sources across eight buyer questions on four AI services. | [$0](https://www.nolyn.ai/pricing) | credit-based | 100 one-time free credits |
 | [Nozzle](https://nozzle.ai/) | SERP-level visibility data and rank tracking at scale. | [$399/mo](https://nozzle.ai/pricing) | monthly | 14-day free trial |
 | [ProRankTracker](https://proranktracker.com/) | Daily position tracking, mobile rankings, and reports. | [See website](https://proranktracker.com/pricing/) | varies | See pricing page |
 | [Rank Ranger](https://www.rankranger.com/) | Rank tracking, SERP features, dashboards, and API access. | [See website](https://www.rankranger.com/pricing) | varies | See pricing page |
@@ -256,6 +257,7 @@ Generate, refresh, optimise, and scale SEO content with editorial control.
 | [Hypertxt](https://hypertxt.ai) | Generate deeply researched SEO and GEO content. | [See website](https://hypertxt.ai) | varies | Check website |
 | [Jasper](https://www.jasper.ai/) | AI content platform for marketing teams and workflows. | [$69/mo](https://www.jasper.ai/pricing) | monthly | 7-day free trial |
 | [Koala](https://koala.sh/) | AI writing and chatbot tools for publishers. | [$9/mo](https://koala.sh/pricing) | monthly | Free trial |
+| [Nolyn LLM Visibility Checker](https://www.nolyn.ai/tools/ai-visibility-checker) | Checks brand mentions and cited sources across eight buyer questions on four AI services. | [$0](https://www.nolyn.ai/pricing) | credit-based | 100 one-time free credits |
 | [NotFair](https://github.com/nowork-studio/NotFair) | Local SEO agents that diagnose organic-search issues from live data and improve metadata, headings, structured data, and content through reviewable changes. | [Free](https://github.com/nowork-studio/NotFair) | open source | Uses an existing Codex or Claude Code login |
 | [Outranking](https://www.outranking.io/) | AI SEO strategy, briefs, and content optimisation. | [See website](https://www.outranking.io/pricing) | varies | See pricing page |
 | [RankIQ](https://www.rankiq.com/) | Keyword libraries and AI content optimisation for bloggers. | [$49/mo](https://www.rankiq.com/pricing) | monthly | Free trial |
