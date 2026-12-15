@@ -116,6 +116,7 @@ Track organic positions, local results, SERP features, and competitors.
 | [Ahrefs](https://ahrefs.com/) | Keyword, backlink, content, and technical SEO platform. | [$129/mo](https://ahrefs.com/pricing) | monthly | Free Webmaster Tools |
 | [DAXRM](https://www.daxrm.com/) | Agency CRM for SEO, PPC, reporting, and team collaboration. | [See website](https://www.daxrm.com/) | varies | Check website |
 | [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) | Open-source dashboard for AI visibility, citations, and competitors. | [See website](https://github.com/danishashko/geo-aeo-tracker) | varies | Check website |
+| [HeatmapSEO](https://heatmapseo.com/) | Open-source Google Maps grid rank tracker with white-label client reports. | [$39/mo](https://heatmapseo.com/#pricing) | monthly | Free plan; free to self-host |
 | [Mangools](https://mangools.com/) | Keyword research, SERP analysis, backlinks, and tracking. | [See website](https://mangools.com/pricing) | varies | See pricing page |
 | [MozBar](https://moz.com/products/pro/seo-toolbar) | Browser toolbar for instant page and SERP metrics. | [See website](https://moz.com/products/pro/seo-toolbar) | varies | Check website |
 | [MST SERP Counter](https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn) | Show position numbers directly in Google search results. | [See website](https://chrome.google.com/webstore/detail/mst-serp-counter-seo-free/dgpekiojagcbjhgfpmmngnkchekcfifn) | varies | Check website |
@@ -325,6 +326,7 @@ Manage listings, monitor map packs, and improve local search presence.
 | [BrightLocal](https://www.brightlocal.com/) | Local rank tracking, citations, audits, and reputation management. | [Custom](https://www.brightlocal.com/pricing/) | quote-based | Free trial |
 | [GeoRanker](https://georanker.com/) | Local rank tracking, SERP data, and citation research. | [$99/mo](https://georanker.com/pricing) | monthly | Free trial |
 | [Grid My Business](https://gridmybusiness.com/) | Local map grid scans and Google Business Profile tracking. | [See website](https://gridmybusiness.com/pricing/) | varies | See pricing page |
+| [HeatmapSEO](https://heatmapseo.com/) | Open-source Google Maps grid rank tracker with white-label client reports. | [$39/mo](https://heatmapseo.com/#pricing) | monthly | Free plan; free to self-host |
 | [Local Falcon](https://www.localfalcon.com/) | Google Maps grid ranking and local competitor visibility. | [$24.99/mo](https://www.localfalcon.com/pricing/) | monthly | Free trial |
 | [Local Viking](https://localviking.com/) | Google Business Profile management and map rank grids. | [See website](https://localviking.com/pricing/) | varies | See pricing page |
 | [Moz Local](https://moz.com/products/local) | Business listing distribution and local presence management. | [$20/mo](https://moz.com/products/local/pricing) | monthly | Free trial |
