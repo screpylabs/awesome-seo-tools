@@ -9,8 +9,8 @@
 01. [All-in-one SEO platforms](#all-in-one-seo-platforms) (24)
 02. [Keyword research and clustering](#keyword-research-and-clustering) (30)
 03. [Rank tracking and SERP intelligence](#rank-tracking-and-serp-intelligence) (31)
-04. [Technical SEO crawlers and audits](#technical-seo-crawlers-and-audits) (38)
-05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (42)
+04. [Technical SEO crawlers and audits](#technical-seo-crawlers-and-audits) (39)
+05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (43)
 06. [AI SEO and content creation](#ai-seo-and-content-creation) (23)
 07. [Backlink research and link building](#backlink-research-and-link-building) (20)
 08. [Digital PR and outreach](#digital-pr-and-outreach) (14)
@@ -26,12 +26,12 @@
 18. [Free search-engine tools](#free-search-engine-tools) (10)
 19. [Uptime and website monitoring](#uptime-and-website-monitoring) (6)
 20. [SEO browser extensions](#seo-browser-extensions) (19)
-21. [SEO validators and checkers](#seo-validators-and-checkers) (22)
+21. [SEO validators and checkers](#seo-validators-and-checkers) (23)
 22. [Social media and Open Graph](#social-media-and-open-graph) (5)
 
 ## About
 
-- **262 unique tools** across **22 SEO workflows**.
+- **263 unique tools** across **22 SEO workflows**.
 - Direct vendor links only; no affiliate links or sponsored ordering.
 - Listings are alphabetical within each category.
 - Pricing last reviewed: **21 July 2026**. Prices can change; always confirm on the vendor website before buying.
@@ -167,6 +167,7 @@ Crawl sites, find technical defects, and monitor indexability at scale.
 | [NotFair](https://github.com/nowork-studio/NotFair) | Agent-led technical and on-page SEO audits using live search data, with fixes proposed as reviewable pull requests. | [Free](https://github.com/nowork-studio/NotFair) | open source | Uses an existing Codex or Claude Code login |
 | [Oncrawl](https://www.oncrawl.com/) | Technical SEO, log analysis, and data-driven crawling. | [Custom](https://www.oncrawl.com/pricing/) | quote-based | Free trial or demo |
 | [OptimalUX](https://optimalux.com/seo-patching) | Real-time SEO patching and A/B testing. | [See website](https://optimalux.com/seo-patching) | varies | Check website |
+| [Oryon Score](https://score.seoryon.com/) | Audit article URLs for crawler access, structured data and freshness from the web or CLI. | [Free](https://github.com/SEOryon/oryon-score) | open source | No signup required |
 | [PressProxy](https://pressproxy.io/) | Serve a blog under a primary domain path with Cloudflare Workers. | [See website](https://pressproxy.io/) | varies | Check website |
 | [Python SEO Analyzer](https://github.com/sethblack/python-seo-analyzer) | Open-source crawler and technical SEO analyser. | [See website](https://github.com/sethblack/python-seo-analyzer) | varies | Check website |
 | [Robots.txt Checker](https://support.google.com/webmasters/answer/6062598) | Check robots.txt syntax and rules. | [See website](https://support.google.com/webmasters/answer/6062598) | varies | Check website |
@@ -218,6 +219,7 @@ Improve pages, briefs, entities, topical coverage, and content quality.
 | [Moz On-Page Grader](https://moz.com/tools/onpage-grader) | Analyse individual-page optimisation opportunities. | [See website](https://moz.com/tools/onpage-grader) | varies | Check website |
 | [NeuronWriter](https://neuronwriter.com/) | Content editor, NLP recommendations, and planning. | [$23/mo](https://neuronwriter.com/pricing) | monthly | Free trial |
 | [OptimalUX](https://optimalux.com/seo-patching) | Real-time SEO patching and A/B testing. | [See website](https://optimalux.com/seo-patching) | varies | Check website |
+| [Oryon Score](https://score.seoryon.com/) | Check published articles for AI search readiness and prioritise fixes to headings, summaries and sourcing. | [Free](https://github.com/SEOryon/oryon-score) | open source | No signup required |
 | [Page Optimizer Pro](https://pageoptimizer.pro/) | On-page recommendations based on ranking-page analysis. | [See website](https://pageoptimizer.pro/pricing/) | varies | See pricing page |
 | [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) | Desktop crawler for site audits, redirects, metadata, and sitemaps. | [£199/year](https://www.screamingfrog.co.uk/seo-spider/pricing/) | annual licence | Free crawl up to 500 URLs |
 | [Screpy](https://screpy.com/) | Website audit, rank tracking, monitoring, and SEO reporting. | [$16/mo](https://screpy.com/pricing/) | annual billing | Free trial |
@@ -561,6 +563,7 @@ Validate sitemaps, structured data, redirects, metadata, and technical SEO signa
 | [linkok.com](https://linkok.com) | Modern broken-link checker. | [See website](https://linkok.com) | varies | Check website |
 | [META SEO Inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef) | Inspect page metadata and surface SEO issues. | [See website](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef) | varies | Check website |
 | [Open Graph Debugger](https://developers.facebook.com/tools/debug/) | Debug Open Graph metadata before sharing. | [See website](https://developers.facebook.com/tools/debug/) | varies | Check website |
+| [Oryon Score](https://score.seoryon.com/) | Check article markup, heading structure and robots.txt rules for AI crawlers. | [Free](https://github.com/SEOryon/oryon-score) | open source | No signup required |
 | [Redirect Path](https://chrome.google.com/webstore/detail/redirect-path/aomidfkchockcldhbkggjokdkkebmdll) | Browser redirect and HTTP-header checker. | [See website](https://chrome.google.com/webstore/detail/redirect-path/aomidfkchockcldhbkggjokdkkebmdll) | varies | Check website |
 | [Robots.txt Checker](https://support.google.com/webmasters/answer/6062598) | Check robots.txt syntax and rules. | [See website](https://support.google.com/webmasters/answer/6062598) | varies | Check website |
 | [Schema.org Validator](https://validator.schema.org/) | Validate Schema.org vocabulary and structured-data syntax. | [Free](https://validator.schema.org/) | free tool | Free tool |
