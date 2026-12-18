@@ -483,6 +483,7 @@ Optimise media performance, discoverability, metadata, and platform search.
 | [Morningfame](https://morningfa.me/) | YouTube SEO guidance, keywords, and channel analytics. | [See website](https://morningfa.me/pricing) | varies | See pricing page |
 | [Screpy](https://screpy.com/) | Website audit, rank tracking, monitoring, and SEO reporting. | [$16/mo](https://screpy.com/pricing/) | annual billing | Free trial |
 | [ShortPixel](https://shortpixel.com/) | Image compression, WebP delivery, and WordPress optimisation. | [See website](https://shortpixel.com/pricing) | varies | See pricing page |
+| [SpokesX Video SEO Schema Generator](https://www.spokesx.com/tools/video-seo-schema-generator) | Generate and validate VideoObject JSON-LD, Clip key moments, and Google video XML sitemaps in the browser. | [Free](https://www.spokesx.com/tools/video-seo-schema-generator) | free tool | Free tool |
 | [Squoosh](https://squoosh.app/) | Browser-based image compression and format conversion. | [Free](https://squoosh.app/) | open source | Free tool |
 | [TinyPNG](https://tinypng.com/) | PNG, JPEG, and WebP compression for fast pages. | [See website](https://tinypng.com/developers) | varies | See pricing page |
 | [TubeBuddy](https://www.tubebuddy.com/) | YouTube keyword research, metadata, and channel optimisation. | [See website](https://www.tubebuddy.com/pricing) | varies | See pricing page |
