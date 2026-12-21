@@ -13,7 +13,7 @@
 05. [On-page SEO and content optimisation](#on-page-seo-and-content-optimisation) (42)
 06. [AI SEO and content creation](#ai-seo-and-content-creation) (23)
 07. [Backlink research and link building](#backlink-research-and-link-building) (20)
-08. [Digital PR and outreach](#digital-pr-and-outreach) (14)
+08. [Digital PR and outreach](#digital-pr-and-outreach) (15)
 09. [Local SEO and map visibility](#local-seo-and-map-visibility) (11)
 10. [Schema and structured data](#schema-and-structured-data) (13)
 11. [Core Web Vitals and site speed](#core-web-vitals-and-site-speed) (13)
@@ -31,7 +31,7 @@
 
 ## About
 
-- **262 unique tools** across **22 SEO workflows**.
+- **263 unique tools** across **22 SEO workflows**.
 - Direct vendor links only; no affiliate links or sponsored ordering.
 - Listings are alphabetical within each category.
 - Pricing last reviewed: **21 July 2026**. Prices can change; always confirm on the vendor website before buying.
@@ -301,6 +301,7 @@ Find journalists, distribute stories, and run scalable outreach campaigns.
 
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
+| [B2B Influencers](https://b2binfluencer.marketing/) | Find newsletters, podcasts and creators covering a topic and check which brands they mention. | [See website](https://b2binfluencer.marketing/for-brands/) | monthly | Free search |
 | [BacklinkGPT](https://www.backlinkgpt.com/) | AI-assisted backlink prospecting and personalised outreach. | [See website](https://www.backlinkgpt.com/) | varies | Check website |
 | [BuzzSumo](https://buzzsumo.com/) | Content research, link analysis, and social media intelligence. | [See website](https://buzzsumo.com/) | varies | Check website |
 | [Cision](https://www.cision.com/) | PR distribution, monitoring, and media intelligence. | [Custom](https://www.cision.com/pricing/) | quote-based | Demo available |
