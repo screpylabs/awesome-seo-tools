@@ -150,7 +150,7 @@ Crawl sites, find technical defects, and monitor indexability at scale.
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
 | [Ahrefs](https://ahrefs.com/) | Keyword, backlink, content, and technical SEO platform. | [$129/mo](https://ahrefs.com/pricing) | monthly | Free Webmaster Tools |
-| [Black SEO Analyzer](https://github.com/sethblack/black-seo-analyzer) | Command-line SEO analysis for search and AI discovery. | [See website](https://github.com/sethblack/black-seo-analyzer) | varies | Check website |
+| [Black SEO Analyzer](https://www.blackseoanalyzer.com/) | Local desktop, CLI and MCP for technical SEO crawls and audits. | [$279](https://www.blackseoanalyzer.com/en/pricing) | one-time | 14-day free trial |
 | [Botify](https://www.botify.com/) | Enterprise crawl, log, and search performance platform. | [Custom](https://www.botify.com/pricing/) | quote-based | Demo available |
 | [Broken Link Checker](https://www.brokenlinkcheck.com/) | Find and report broken links on a website. | [See website](https://www.brokenlinkcheck.com/) | varies | Check website |
 | [BROWSEO](https://www.browseo.net) | View a page through a search-engine-style text rendering. | [See website](https://www.browseo.net) | varies | Check website |
