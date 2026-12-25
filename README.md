@@ -244,6 +244,7 @@ Generate, refresh, optimise, and scale SEO content with editorial control.
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
 | [AltTextLab](https://www.alttextlab.com/) | Generate accessible, SEO-oriented image alt text with AI. | [See website](https://www.alttextlab.com/) | varies | Check website |
+| [Am I the Answer](https://amitheanswer.com/) | AI visibility audit for local service businesses: checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name the business and which competitors they recommend instead. | [€99](https://amitheanswer.com/pricing) | one-time | Free check |
 | [Anyword](https://anyword.com/) | AI copywriting with performance prediction. | [$49/mo](https://anyword.com/pricing/) | monthly | 7-day free trial |
 | [BlogBud AI](https://blogbud.ai) | Generate SEO articles and export them to popular CMS platforms. | [See website](https://blogbud.ai) | varies | Check website |
 | [Content at Scale](https://contentatscale.ai/) | Long-form AI writing and content optimisation workflows. | [See website](https://contentatscale.ai/pricing/) | varies | See pricing page |
@@ -322,6 +323,7 @@ Manage listings, monitor map packs, and improve local search presence.
 
 | Tool | Best for | Starting price | Billing | Free plan or trial |
 | --- | --- | --- | --- | --- |
+| [Am I the Answer](https://amitheanswer.com/) | AI visibility audit for local service businesses: checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name the business and which competitors they recommend instead. | [€99](https://amitheanswer.com/pricing) | one-time | Free check |
 | [BrightLocal](https://www.brightlocal.com/) | Local rank tracking, citations, audits, and reputation management. | [Custom](https://www.brightlocal.com/pricing/) | quote-based | Free trial |
 | [GeoRanker](https://georanker.com/) | Local rank tracking, SERP data, and citation research. | [$99/mo](https://georanker.com/pricing) | monthly | Free trial |
 | [Grid My Business](https://gridmybusiness.com/) | Local map grid scans and Google Business Profile tracking. | [See website](https://gridmybusiness.com/pricing/) | varies | See pricing page |
